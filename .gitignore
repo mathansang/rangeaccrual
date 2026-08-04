@@ -1,0 +1,26 @@
+# VBA 프로젝트 관련 파일
+__pycache__/
+build/
+dist/
+pyscripts/__pycache__/
+pyscripts/logs/
+export/
+temp/
+
+*.pyc
+
+# IDE 관련 파일
+.vs/
+.vscode/
+.pytest_cache/
+.idea/
+.project
+
+# Logs
+*.log
+
+*.xlsx
+~*
+files/
+vb/
+doc/
