@@ -1,26 +1,5 @@
-' === Workbook local copy of Utils (sample, not live VBE) ===
-' === Workbook local copy of Utils (sample, not live VBE) ===
-' === Workbook local copy of Utils (sample, not live VBE) ===
-' === Workbook local copy of Utils (sample, not live VBE) ===
-' === Workbook local copy of Utils (sample, not live VBE) ===
-' === Workbook local copy of Utils (sample, not live VBE) ===
-' === Workbook local copy of Utils (sample, not live VBE) ===
 ' Attribute VB_Name = "Utils"  ' VBE 붙여넣기 시 주석 유지 (Import 시에만 필요)
 Option Explicit
-' [LOCAL EDIT] sample workbook delta for Diff demo
-
-' [LOCAL EDIT] sample workbook delta for Diff demo
-
-' [LOCAL EDIT] sample workbook delta for Diff demo
-
-' [LOCAL EDIT] sample workbook delta for Diff demo
-
-' [LOCAL EDIT] sample workbook delta for Diff demo
-
-' [LOCAL EDIT] sample workbook delta for Diff demo
-
-' [LOCAL EDIT] sample workbook delta for Diff demo
-
 
 ' ============================================================
 ' Auto-generated Excel VBA module (VBE paste-ready)
@@ -29,7 +8,6 @@ Option Explicit
 ' 이메일      : math.ansang@gmail.com
 ' 작성일      : 2026-07-17
 ' 버전        : 1.0.0
-' github     : https://github.com/mathansang/rangeaccrual
 ' 설명        : Range Accrual Excel VBA 전용 유틸리티 모듈.
 '               셀주소/Range 해석, 커브 표 정리(Compact),
 '               Variant 결과를 시트에 쓰기, 로그 출력 지원.

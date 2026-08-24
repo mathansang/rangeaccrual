@@ -1,26 +1,5 @@
-' === Workbook local copy of SingleRangeAccrual (sample, not live VBE) ===
-' === Workbook local copy of SingleRangeAccrual (sample, not live VBE) ===
-' === Workbook local copy of SingleRangeAccrual (sample, not live VBE) ===
-' === Workbook local copy of SingleRangeAccrual (sample, not live VBE) ===
-' === Workbook local copy of SingleRangeAccrual (sample, not live VBE) ===
-' === Workbook local copy of SingleRangeAccrual (sample, not live VBE) ===
-' === Workbook local copy of SingleRangeAccrual (sample, not live VBE) ===
 ' Attribute VB_Name = "SingleRangeAccrual"  ' VBE 붙여넣기 시 주석 유지 (Import 시에만 필요)
 Option Explicit
-' [LOCAL EDIT] sample workbook delta for Diff demo
-
-' [LOCAL EDIT] sample workbook delta for Diff demo
-
-' [LOCAL EDIT] sample workbook delta for Diff demo
-
-' [LOCAL EDIT] sample workbook delta for Diff demo
-
-' [LOCAL EDIT] sample workbook delta for Diff demo
-
-' [LOCAL EDIT] sample workbook delta for Diff demo
-
-' [LOCAL EDIT] sample workbook delta for Diff demo
-
 
 ' ============================================================
 ' Auto-generated Excel VBA module (VBE paste-ready)
@@ -29,7 +8,6 @@ Option Explicit
 ' 이메일      : math.ansang@gmail.com
 ' 작성일      : 2026-07-17
 ' 버전        : 1.2.0
-' github     : https://github.com/mathansang/rangeaccrual
 ' 설명        : Single Range Accrual 채권 가격/현금흐름 Excel VBA 모듈.
 '               Hull-White 1F MC 기반 평가, 조기상환(Call) 옵션,
 '               RiskFree / Index / Discount 커브 분리 지원.

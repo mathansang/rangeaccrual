@@ -1,26 +1,5 @@
-' === Workbook local copy of HullWhite1F (sample, not live VBE) ===
-' === Workbook local copy of HullWhite1F (sample, not live VBE) ===
-' === Workbook local copy of HullWhite1F (sample, not live VBE) ===
-' === Workbook local copy of HullWhite1F (sample, not live VBE) ===
-' === Workbook local copy of HullWhite1F (sample, not live VBE) ===
-' === Workbook local copy of HullWhite1F (sample, not live VBE) ===
-' === Workbook local copy of HullWhite1F (sample, not live VBE) ===
 ' Attribute VB_Name = "HullWhite1F"  ' VBE 붙여넣기 시 주석 유지 (Import 시에만 필요)
 Option Explicit
-' [LOCAL EDIT] sample workbook delta for Diff demo
-
-' [LOCAL EDIT] sample workbook delta for Diff demo
-
-' [LOCAL EDIT] sample workbook delta for Diff demo
-
-' [LOCAL EDIT] sample workbook delta for Diff demo
-
-' [LOCAL EDIT] sample workbook delta for Diff demo
-
-' [LOCAL EDIT] sample workbook delta for Diff demo
-
-' [LOCAL EDIT] sample workbook delta for Diff demo
-
 
 ' ============================================================
 ' Auto-generated Excel VBA module (VBE paste-ready)
@@ -29,7 +8,6 @@ Option Explicit
 ' 이메일      : math.ansang@gmail.com
 ' 작성일      : 2026-07-17
 ' 버전        : 1.2.0
-' github     : https://github.com/mathansang/rangeaccrual
 ' 설명        : Hull-White 1-Factor 단기금리 모형 시나리오 생성 모듈.
 '               제로커브/플랫커브 피팅, short-rate 경로 시뮬레이션,
 '               spot/forward rate forecast UDF 제공.
